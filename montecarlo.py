@@ -14,7 +14,7 @@ log_returns = np.log(1 + stock_data.pct_change().dropna())
 
 # Parameters for simulation
 num_simulations = 100
-num_days = 252  # Simulate for 1 year
+num_days = 2433  # Simulate for 4.5 year
 
 last_price = stock_dat.iloc[-1]
 mu = log_returns.mean()
