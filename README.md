@@ -2,8 +2,7 @@
 
 A small collection of Python scripts exploring options pricing, risk analytics,
 and basic quantitative trading strategies. Each script is self-contained and
-can be run independently — they originated as coursework / Colab notebooks and
-have been collected here as standalone `.py` files.
+can be run independently.
 
 ## Contents
 
