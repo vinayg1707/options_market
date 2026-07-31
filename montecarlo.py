@@ -5,8 +5,8 @@ import pandas as pd
 
 # Download historical stock data
 ticker = "AAPL"  
-stock_data = yf.download(ticker, start="2022-01-01", end="2024-12-31")
-stock_data = stock_data['Adj Close']
+stock_data = yf.download(ticker, start="2022-01-01", end="2026-07-25")
+stock_data = stock_data['Close']
 stock_data.dropna(inplace=True)
 
 # Calculate log returns
@@ -16,7 +16,7 @@ log_returns = np.log(1 + stock_data.pct_change().dropna())
 num_simulations = 100
 num_days = 252  # Simulate for 1 year
 
-last_price = stock_data[-1]
+last_price = stock_dat.iloc[-1]
 mu = log_returns.mean()
 sigma = log_returns.std()
 
