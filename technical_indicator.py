@@ -51,7 +51,7 @@ def calculate_performance(portfolio_value):
     sharpe_ratio = returns.mean() / returns.std() * np.sqrt(252)
     return returns, sharpe_ratio
 
-sensex = yf.download('^BSESN', start='2021-01-01', end='2024-01-01')
+sensex = yf.download('^BSESN', start='2021-01-01', end='2026-07-25')
 
 sensex = MACD(sensex)
 sensex = generate_signals(sensex)
