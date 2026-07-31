@@ -8,8 +8,8 @@ can be run independently.
 
 | Script | What it does |
 | --- | --- |
-| `butterfloy_spread.py` | Computes the profit / loss of a long-call **butterfly spread** at expiration given three strikes, the corresponding premiums, and the spot price. |
-| `q5.py` | Calculates the total cost of a **protective put** strategy (long stock + long put). |
+| `butterfloy_spread.py` | This program calculates the final profit or loss of a Long Call Butterfly strategy using the three strike prices, option premiums, and the stock's price at expiry. |
+| `q5.py` | Calculates the total cost of a **protective put** strategy (Stock Price + Put Option Premium). |
 | `Volatility_check.py` | Downloads 1 year of daily prices via `yfinance` for AAPL, GOOGL, MSFT, AMZN, META and prints **daily and annualized volatility** for each. |
 | `technical_indicator.py` | Implements the **MACD** indicator on the SENSEX, generates buy/sell signals, runs a simple backtest, and reports the final portfolio value and Sharpe ratio. |
 | `montecarlo.py` | Runs a **Monte Carlo simulation** of future AAPL prices using log-returns, plots the historical and simulated paths, and exports the simulations to `monte_carlo_simulations.xlsx`. |
